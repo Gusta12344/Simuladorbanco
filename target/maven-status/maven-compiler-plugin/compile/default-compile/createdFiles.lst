@@ -1,0 +1,7 @@
+com\showdomilhao\simuladorbanco\Cliente.class
+com\showdomilhao\simuladorbanco\FilaCompartilhada.class
+com\showdomilhao\simuladorbanco\MainFrame.class
+com\showdomilhao\simuladorbanco\ThreadCaixa.class
+com\showdomilhao\simuladorbanco\ThreadCliente.class
+com\showdomilhao\simuladorbanco\ThreadCaixa$LogCallback.class
+com\showdomilhao\simuladorbanco\Main.class
